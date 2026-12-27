@@ -45,7 +45,7 @@ L'analisi è stata articolata nelle seguenti fasi:
 5. Visualizzazione dei risultati attraverso grafici PCA, Volcano plot, MA plot e heatmap.
 
 6. Analisi funzionale dei geni mediante Gene Ontology (GO), con particolare attenzione ai processi biologici (*Biological Process*).
-## 
+ 
 ## **5. Risultati principali**
 L'analisi dell'espressione differenziale è stata condotta su 17.237 geni, utilizzando il modello statistico DESeq2 con un disegno appaiato per paziente.
 
@@ -55,7 +55,17 @@ I risultati comprendono geni con espressione aumentata e diminuita nel tessuto t
 
 ## **6. Grafici e tabelle**
 I risultati dell'analisi sono stati rappresentati attraverso diverse visualizzazioni:
+### Grafici
 
+- [PCA plot](results/plots/PCA_TCGA_BRCA.png)
+- [Volcano plot](results/plots/volcano_plot_TCGA_BRCA.png)
+- [MA plot](results/plots/MA_plot_TCGA_BRCA.png)
+- [Heatmap delle distanze](results/plots/heatmap_distanze_TCGA_BRCA.png)
+
+### Tabelle
+
+- [Geni differenzialmente espressi](results/tables/geni_differenzialmente_espressi.csv)
+- [Riepilogo del controllo qualità (QC)](results/tables/riepilogo_QC.csv)
 - **PCA plot:** utilizzato per osservare la distribuzione dei campioni e le differenze globali tra tessuti tumorali e normali.
 
 - **Volcano plot:** utilizzato per visualizzare i geni aumentati e diminuiti nel tessuto tumorale.
@@ -154,7 +164,17 @@ The results included genes with both increased and decreased expression in tumor
 
 ## **6. Figures and tables**
 The analysis results were represented using several visualizations:
+### Figures
 
+- [PCA plot](results/plots/PCA_TCGA_BRCA.png)
+- [Volcano plot](results/plots/volcano_plot_TCGA_BRCA.png)
+- [MA plot](results/plots/MA_plot_TCGA_BRCA.png)
+- [Sample distance heatmap](results/plots/heatmap_distanze_TCGA_BRCA.png)
+
+### Tables
+
+- [Differentially expressed genes](results/tables/geni_differenzialmente_espressi.csv)
+- [Quality control (QC) summary](results/tables/riepilogo_QC.csv)
 - **PCA plot:** used to examine sample distribution and global differences between tumor and normal tissues.
 
 - **Volcano plot:** used to visualize genes with increased and decreased expression in tumor tissue.
